@@ -18,7 +18,8 @@ jobs:
       - name: Unpack site
         run: |
           mkdir -p site
-          unzip -o hossam-platform-preview.zip -d site
+          unzip -o *.zip -d site
+          ls site
       - uses: actions/configure-pages@v5
         with:
           enablement: true
